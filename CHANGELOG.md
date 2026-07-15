@@ -46,6 +46,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   the same "use `onepassword` instead" correction that `--provider 1password`
   gives, instead of a generic undefined-alias error.
 - `import` prints its per-secret summary in a stable, name-sorted order.
+- The prebuilt Linux addons of the Node SDK are now built against glibc 2.28
+  (manylinux_2_28) with libdbus compiled in statically, so `npm install
+  secretspec` works on Amazon Linux 2023, RHEL 8/9, and other distros with an
+  older glibc, instead of the addon failing to load with "version `GLIBC_2.38'
+  not found". ([#136](https://github.com/cachix/secretspec/issues/136))
 
 ## [0.14.0] - 2026-07-09
 
